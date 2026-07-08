@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6t0375/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0375/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0375_001-T.yaml, hash: 'sha256:7a5a87636e881d879fc79e1c0c9cca8c1252774b1cb1497dae330a398e78439a'}
+  - {seq: 2, filename: KR6t0375_002-T.yaml, hash: 'sha256:da7b825192b4dd1b17df654181038405a2ec43f345b3ff0e3cfda7b931f10f1e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0375_001-T.markers.yaml, hash: 'sha256:9162dd6d3e4d08359a308002fb0a0b6cd2ef310484c590266737f3b19da116f9'}
+  - {seq: 2, role: markers, filename: assets/KR6t0375_002-T.markers.yaml, hash: 'sha256:c1e3b807252775f82af84e3eee387e6351c30af468a61c43894cbbd9f86ac482'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1788
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1365
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0375_T_002-0753a21.h.2
+    span:
+    - body
+    - 0
+    - 1365
+  label: 本願寺聖人親鸞傳繪下
+  type: section
+  level: 2
+metadata:
+  title: 本願寺聖人親鸞傳繪
+  identifiers:
+    krp: KR6t0375
+    canon: T
+    vol: '83'
+    'no': '2664'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0375.xml
+  edition:
+    short: T
+hash: sha256:08ebe11130321acace2b2d9895fb26f222d2aae197efecb97c7ea411dce8adb0
